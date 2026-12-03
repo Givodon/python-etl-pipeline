@@ -1,5 +1,8 @@
 # Python ETL Pipeline
 
+
+![Python ETL CI](https://github.com/Givodon/python-etl-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)
+
 A Python-based ETL (Extract, Transform, Load) pipeline that extracts sales data from CSV files, transforms and validates records, calculates sales revenue, and loads valid records into a SQLite database.
 
 The pipeline also identifies invalid records and stores them separately for auditing and troubleshooting.
